@@ -1,1 +1,1 @@
-game cross-zero
+game cross-zero child
